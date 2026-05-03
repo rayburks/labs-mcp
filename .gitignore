@@ -1,0 +1,15 @@
+# Build outputs
+bin/
+obj/
+
+# VS / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# NuGet
+packages/
+
+# dotnet publish
+publish/

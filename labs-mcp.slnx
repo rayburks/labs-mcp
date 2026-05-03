@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LabsMcp.AzureResourcesServer/LabsMcp.AzureResourcesServer.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LabsMcp.AzureResourcesServer.Tests/LabsMcp.AzureResourcesServer.Tests.csproj" />
+  </Folder>
+</Solution>
